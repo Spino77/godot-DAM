@@ -2,14 +2,14 @@
 
 [ext_resource type="Script" uid="uid://c62w4nk61iq5r" path="res://scripts/inventory_test.gd" id="1_d7620"]
 [ext_resource type="Script" uid="uid://dnp6muoj3e72d" path="res://addons/Swift_Inventory/Classes/SwiftGrid.gd" id="1_fqdny"]
-[ext_resource type="Script" uid="uid://8xv7tupboav2" path="res://addons/Swift_Inventory/Classes/SwiftItemStack.gd" id="2_7f406"]
-[ext_resource type="Script" uid="uid://n72h5cs3yd3b" path="res://addons/Swift_Inventory/Classes/SwiftRule.gd" id="5_w6bp1"]
-[ext_resource type="Script" uid="uid://ddpogvrv0ol54" path="res://addons/Swift_Inventory/Classes/SwiftInventory.gd" id="6_2c04f"]
-
-[sub_resource type="Resource" id="Resource_h4eg0"]
-script = ExtResource("6_2c04f")
-size = 12
-metadata/_custom_type_script = "uid://ddpogvrv0ol54"
+[ext_resource type="Resource" uid="uid://ch27lnyh4tw0i" path="res://inventarios/player_inventory.tres" id="3_w6bp1"]
+[ext_resource type="Script" uid="uid://dhy6gv7gqku00" path="res://addons/Swift_Inventory/Classes/SwiftHotbar.gd" id="6_b8svu"]
+[ext_resource type="Script" uid="uid://d23wkaooq0n8c" path="res://addons/Swift_Inventory/Classes/SwiftInfo.gd" id="6_d7620"]
+[ext_resource type="Script" uid="uid://c6y41sbqj8vxo" path="res://escenas/hotbar.gd" id="6_w6bp1"]
+[ext_resource type="Script" uid="uid://bxikxeqm4i4e3" path="res://addons/Swift_Inventory/Example/Scripts/example_info_panel.gd" id="7_7f406"]
+[ext_resource type="Resource" uid="uid://dtwuywatdmtxm" path="res://addons/Swift_Inventory/Example/Inventories/player_inventory.tres" id="7_sakpj"]
+[ext_resource type="Resource" uid="uid://du3dl02julewe" path="res://inventarios/player_equipment.tres" id="8_w6bp1"]
+[ext_resource type="Script" uid="uid://b04cftmp2u6bd" path="res://escenas/player_equipment.gd" id="9_2c04f"]
 
 [node name="Control" type="Control" unique_id=1396481639]
 layout_mode = 3
@@ -19,24 +19,112 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2065548515]
+[node name="PlayerInventory" type="VBoxContainer" parent="." unique_id=2065548515]
 texture_filter = 1
 layout_mode = 0
-offset_right = 512.0
-offset_bottom = 168.0
+offset_left = 271.0
+offset_top = 32.0
+offset_right = 783.0
+offset_bottom = 200.0
 script = ExtResource("1_d7620")
 
-[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=674669787]
+[node name="PanelContainer" type="PanelContainer" parent="PlayerInventory" unique_id=674669787]
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/PanelContainer" unique_id=664295788]
+[node name="MarginContainer" type="MarginContainer" parent="PlayerInventory/PanelContainer" unique_id=664295788]
 layout_mode = 2
 
-[node name="SwiftGrid" type="Container" parent="VBoxContainer/PanelContainer/MarginContainer" unique_id=964931993]
+[node name="SwiftGrid" type="Container" parent="PlayerInventory/PanelContainer/MarginContainer" unique_id=964931993]
 custom_minimum_size = Vector2(82, 168)
 layout_mode = 2
 script = ExtResource("1_fqdny")
 inventory_size = 12
-swift_inventory = SubResource("Resource_h4eg0")
+swift_inventory = ExtResource("3_w6bp1")
 slot_size = Vector2i(82, 82)
 metadata/_custom_type_script = "uid://dnp6muoj3e72d"
+
+[node name="Hotbar" type="VBoxContainer" parent="." unique_id=310651174]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 966.0
+offset_right = 888.0
+offset_bottom = 1048.0
+script = ExtResource("6_w6bp1")
+
+[node name="PanelContainer" type="PanelContainer" parent="Hotbar" unique_id=2078206985]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Hotbar/PanelContainer" unique_id=1976956341]
+layout_mode = 2
+
+[node name="SwiftHotbar" type="Container" parent="Hotbar/PanelContainer/MarginContainer" unique_id=1794721042]
+custom_minimum_size = Vector2(856, 82)
+layout_mode = 2
+script = ExtResource("6_b8svu")
+swift_inventory = ExtResource("7_sakpj")
+slot_size = Vector2i(82, 82)
+metadata/_custom_type_script = "uid://dhy6gv7gqku00"
+
+[node name="PlayerEquipment" type="VBoxContainer" parent="." unique_id=1913032236]
+texture_filter = 1
+layout_mode = 0
+offset_left = 32.0
+offset_top = 490.0
+offset_right = 208.0
+offset_bottom = 800.0
+script = ExtResource("9_2c04f")
+
+[node name="PanelContainer" type="PanelContainer" parent="PlayerEquipment" unique_id=1938373307]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PlayerEquipment/PanelContainer" unique_id=131268219]
+layout_mode = 2
+
+[node name="SwiftGrid" type="Container" parent="PlayerEquipment/PanelContainer/MarginContainer" unique_id=652092760]
+custom_minimum_size = Vector2(82, 310)
+layout_mode = 2
+script = ExtResource("1_fqdny")
+inventory_size = 6
+separation = Vector2i(12, 32)
+swift_inventory = ExtResource("8_w6bp1")
+slot_size = Vector2i(82, 82)
+metadata/_custom_type_script = "uid://dnp6muoj3e72d"
+
+[node name="SwiftInfo" type="Control" parent="." unique_id=190092058]
+z_index = 1
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("6_d7620")
+metadata/_custom_type_script = "uid://d23wkaooq0n8c"
+
+[node name="PanelContainer" type="PanelContainer" parent="SwiftInfo" unique_id=243236299]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("7_7f406")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SwiftInfo/PanelContainer" unique_id=161448366]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Label" type="Label" parent="SwiftInfo/PanelContainer/VBoxContainer" unique_id=1848766854]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="SwiftInfo/PanelContainer/VBoxContainer" unique_id=665934091]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="SwiftInfo/PanelContainer/VBoxContainer" unique_id=1010195647]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="SwiftInfo/PanelContainer/VBoxContainer" unique_id=696206149]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="SwiftInfo/PanelContainer/VBoxContainer" unique_id=631739203]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_alignment = 1
+
+[connection signal="on_info_changed" from="SwiftInfo" to="SwiftInfo/PanelContainer" method="_on_swift_info_on_info_changed"]
