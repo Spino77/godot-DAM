@@ -18,3 +18,20 @@ extends Resource
 @export var max_stack_size: int = 1
 ## Labels used to categorize or query the item.
 @export var tags: Array[StringName] = []
+##ADDED | Category to use for equipment 
+@export var category: categories
+
+#Categories for use in the items
+enum categories {
+	BLADED_SHORT_WEAPON,
+	BLADED_LONG_WEAPON,
+	BLUNT_SHORT_WEAPON,
+	BLUNT_LONG_WEAPON,
+	HEAD_ARMOUR,
+	BODY_ARMOUR,
+	LEG_ARMOUR,
+	SHOULDER_ARMOUR,
+	ARM_ARMOUR,
+	POTION,
+	FOOD
+}

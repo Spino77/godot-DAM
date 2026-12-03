@@ -9,4 +9,5 @@ id = &"longsword"
 display_name = "Longsword"
 description = "A sharp longsword"
 icon = ExtResource("1_jsohj")
+category = 1
 metadata/_custom_type_script = "uid://cq5053m8y7vf1"

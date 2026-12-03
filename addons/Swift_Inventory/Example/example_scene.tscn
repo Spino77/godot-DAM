@@ -231,10 +231,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="SwiftGrid" type="Container" parent="PlayerEquipment/PanelContainer/MarginContainer/VBoxContainer" unique_id=1565448050]
-custom_minimum_size = Vector2(264, 64)
+custom_minimum_size = Vector2(264, 172)
 layout_mode = 2
 script = ExtResource("1_gswx4")
-inventory_size = 3
+inventory_size = 6
 separation = Vector2i(44, 44)
 swift_inventory = ExtResource("10_gjult")
 slot_size = Vector2i(64, 64)

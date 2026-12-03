@@ -36,7 +36,12 @@ func accepts(stack: SwiftItemStack, inventory: SwiftInventory, address: int) -> 
 		return false
 	return _accepts(stack, inventory, address)
 
-
 ## Override for custom item definition or instance metadata checks.
 func _accepts(_stack: SwiftItemStack, _inventory: SwiftInventory, _address: int) -> bool:
-	return true
+	#CHECK HERE OR ADD OTHER METHODS FOR CHECKING CATEGORY
+	#Make sure to use a number to check enums and not convert to string as it doesnt work
+	var category = _stack.item_data.category
+	if (category == 0):
+		return true
+	else:
+		return false

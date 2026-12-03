@@ -9,4 +9,5 @@ id = &"mace"
 display_name = "Mace"
 description = "A blunt mace"
 icon = ExtResource("1_ccm6u")
+category = 2
 metadata/_custom_type_script = "uid://cq5053m8y7vf1"
