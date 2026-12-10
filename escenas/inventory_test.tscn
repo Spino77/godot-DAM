@@ -52,7 +52,7 @@ metadata/_custom_type_script = "uid://dnp6muoj3e72d"
 layout_mode = 0
 offset_left = 32.0
 offset_top = 966.0
-offset_right = 888.0
+offset_right = 544.0
 offset_bottom = 1048.0
 script = ExtResource("6_w6bp1")
 
@@ -63,9 +63,10 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="SwiftHotbar" type="Container" parent="Hotbar/PanelContainer/MarginContainer" unique_id=1794721042]
-custom_minimum_size = Vector2(856, 82)
+custom_minimum_size = Vector2(512, 82)
 layout_mode = 2
 script = ExtResource("6_b8svu")
+slot_count = 6
 selected_color = Color(0.33906767, 0.5035811, 0.6509863, 1)
 swift_inventory = ExtResource("3_w6bp1")
 slot_size = Vector2i(82, 82)
