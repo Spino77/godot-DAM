@@ -9,6 +9,7 @@ extends Resource
 @export var blocked_ids: Array[StringName] = []
 @export var allowed_tags: Array[StringName] = []
 @export var blocked_tags: Array[StringName] = []
+@export var allowed_category: Array[int] = []
 ## Require every allowed tag instead of at least one.
 @export var require_all_tags: bool = false
 ## Zero uses the item's limit. Positive values cap the total quantity at one address.
@@ -41,7 +42,7 @@ func _accepts(_stack: SwiftItemStack, _inventory: SwiftInventory, _address: int)
 	#CHECK HERE OR ADD OTHER METHODS FOR CHECKING CATEGORY
 	#Make sure to use a number to check enums and not convert to string as it doesnt work
 	var category = _stack.item_data.category
-	if (category == 0):
+	if (category in allowed_category):
 		return true
 	else:
 		return false

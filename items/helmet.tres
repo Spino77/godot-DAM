@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SwiftItemData" format=3 uid="uid://dhfq3tu5tm6nt"]
+
+[ext_resource type="Texture2D" uid="uid://dxi8bumykb8ax" path="res://sprites/Helmet.png" id="1_6u1ak"]
+[ext_resource type="Script" uid="uid://cq5053m8y7vf1" path="res://addons/Swift_Inventory/Classes/SwiftItemData.gd" id="1_7m0id"]
+
+[resource]
+script = ExtResource("1_7m0id")
+id = &"helmet"
+display_name = "Helmet"
+description = "A helmet"
+icon = ExtResource("1_6u1ak")
+category = 4
+metadata/_custom_type_script = "uid://cq5053m8y7vf1"

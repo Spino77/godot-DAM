@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SwiftItemData" format=3 uid="uid://dhsmhxn0e7m6y"]
+
+[ext_resource type="Script" uid="uid://cq5053m8y7vf1" path="res://addons/Swift_Inventory/Classes/SwiftItemData.gd" id="1_ovbv0"]
+[ext_resource type="Texture2D" uid="uid://dtlqcr4y1w4bc" path="res://sprites/Greaves.png" id="1_yv41a"]
+
+[resource]
+script = ExtResource("1_ovbv0")
+id = &"plate_graves"
+display_name = "Plate greaves"
+description = "A pair of plate greaves that cover the legs"
+icon = ExtResource("1_yv41a")
+category = 6
+metadata/_custom_type_script = "uid://cq5053m8y7vf1"
