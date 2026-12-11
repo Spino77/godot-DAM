@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bx6ewkbnkw1rl"
-path="res://.godot/imported/Warrior_Sheet_recentered.png-2435335795e252f269253c47437f9c34.ctex"
+uid="uid://td4yx6dr3qk"
+path="res://.godot/imported/Jump-Sheet.png-e1cbf15317e3b87065c539462fcceabb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/warrior_sheet/warrior/Warrior_Sheet_recentered.png"
-dest_files=["res://.godot/imported/Warrior_Sheet_recentered.png-2435335795e252f269253c47437f9c34.ctex"]
+source_file="res://sprites/warrior_sheet/warrior/Jump-Sheet.png"
+dest_files=["res://.godot/imported/Jump-Sheet.png-e1cbf15317e3b87065c539462fcceabb.ctex"]
 
 [params]
 

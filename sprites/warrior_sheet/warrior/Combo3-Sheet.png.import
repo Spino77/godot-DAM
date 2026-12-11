@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cugaqkyy7on7t"
-path="res://.godot/imported/WomanWarriorDemo-Sheet.png-d01a02e32e0cb6ed4168d4f8e699afbf.ctex"
+uid="uid://cjp1cm5lecpqt"
+path="res://.godot/imported/Combo3-Sheet.png-d0fd3b48f6bf5da22507f7aa63b89244.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/warrior_sheet/warrior/WomanWarriorDemo-Sheet.png"
-dest_files=["res://.godot/imported/WomanWarriorDemo-Sheet.png-d01a02e32e0cb6ed4168d4f8e699afbf.ctex"]
+source_file="res://sprites/warrior_sheet/warrior/Combo3-Sheet.png"
+dest_files=["res://.godot/imported/Combo3-Sheet.png-d0fd3b48f6bf5da22507f7aa63b89244.ctex"]
 
 [params]
 

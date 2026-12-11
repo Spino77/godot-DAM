@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dejor8x8xjdae"
-path="res://.godot/imported/Warrior_SheetnoEffect.png-1845f5e95692c5c22dfa20d5263aaca1.ctex"
+uid="uid://blvp14xyoquq1"
+path="res://.godot/imported/Run-Sheet.png-115a0b7462b417a2b1b128a336e1c1ac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/warrior_sheet/warrior/Warrior_SheetnoEffect.png"
-dest_files=["res://.godot/imported/Warrior_SheetnoEffect.png-1845f5e95692c5c22dfa20d5263aaca1.ctex"]
+source_file="res://sprites/warrior_sheet/warrior/Run-Sheet.png"
+dest_files=["res://.godot/imported/Run-Sheet.png-115a0b7462b417a2b1b128a336e1c1ac.ctex"]
 
 [params]
 

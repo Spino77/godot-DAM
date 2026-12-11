@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfnp1ifigjo6k"
-path="res://.godot/imported/Warrior_Sheet-Effect.png-a161f6abaece654aff2a91a24ef67e9d.ctex"
+uid="uid://d22nr3shxjac0"
+path="res://.godot/imported/Hit-Sheet.png-a0f752e6470d208a6213e94cbe7ca6dc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/warrior_sheet/warrior/Warrior_Sheet-Effect.png"
-dest_files=["res://.godot/imported/Warrior_Sheet-Effect.png-a161f6abaece654aff2a91a24ef67e9d.ctex"]
+source_file="res://sprites/warrior_sheet/warrior/Hit-Sheet.png"
+dest_files=["res://.godot/imported/Hit-Sheet.png-a0f752e6470d208a6213e94cbe7ca6dc.ctex"]
 
 [params]
 
