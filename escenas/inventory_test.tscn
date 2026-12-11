@@ -7,9 +7,14 @@
 [ext_resource type="Script" uid="uid://d23wkaooq0n8c" path="res://addons/Swift_Inventory/Classes/SwiftInfo.gd" id="6_d7620"]
 [ext_resource type="Script" uid="uid://c6y41sbqj8vxo" path="res://escenas/hotbar.gd" id="6_w6bp1"]
 [ext_resource type="Script" uid="uid://bxikxeqm4i4e3" path="res://addons/Swift_Inventory/Example/Scripts/example_info_panel.gd" id="7_7f406"]
-[ext_resource type="Resource" uid="uid://dtwuywatdmtxm" path="res://addons/Swift_Inventory/Example/Inventories/player_inventory.tres" id="7_sakpj"]
 [ext_resource type="Resource" uid="uid://du3dl02julewe" path="res://inventarios/player_equipment.tres" id="8_w6bp1"]
 [ext_resource type="Script" uid="uid://b04cftmp2u6bd" path="res://escenas/player_equipment.gd" id="9_2c04f"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_w6bp1"]
+load_path = "res://.godot/imported/equipment_logo.png-55b9b25968ab3e8972fa93c4a308aaa7.ctex"
+
+[sub_resource type="LabelSettings" id="LabelSettings_qq7qp"]
+font_size = 12
 
 [node name="Control" type="Control" unique_id=1396481639]
 layout_mode = 3
@@ -47,7 +52,7 @@ metadata/_custom_type_script = "uid://dnp6muoj3e72d"
 layout_mode = 0
 offset_left = 32.0
 offset_top = 966.0
-offset_right = 888.0
+offset_right = 544.0
 offset_bottom = 1048.0
 script = ExtResource("6_w6bp1")
 
@@ -58,10 +63,12 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="SwiftHotbar" type="Container" parent="Hotbar/PanelContainer/MarginContainer" unique_id=1794721042]
-custom_minimum_size = Vector2(856, 82)
+custom_minimum_size = Vector2(512, 82)
 layout_mode = 2
 script = ExtResource("6_b8svu")
-swift_inventory = ExtResource("7_sakpj")
+slot_count = 6
+selected_color = Color(0.33906767, 0.5035811, 0.6509863, 1)
+swift_inventory = ExtResource("3_w6bp1")
 slot_size = Vector2i(82, 82)
 metadata/_custom_type_script = "uid://dhy6gv7gqku00"
 
@@ -80,7 +87,25 @@ layout_mode = 2
 [node name="MarginContainer" type="MarginContainer" parent="PlayerEquipment/PanelContainer" unique_id=131268219]
 layout_mode = 2
 
-[node name="SwiftGrid" type="Container" parent="PlayerEquipment/PanelContainer/MarginContainer" unique_id=652092760]
+[node name="VBoxContainer" type="VBoxContainer" parent="PlayerEquipment/PanelContainer/MarginContainer" unique_id=23836940]
+texture_filter = 1
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="PlayerEquipment/PanelContainer/MarginContainer/VBoxContainer" unique_id=2010154837]
+position = Vector2(41, -36.000004)
+scale = Vector2(1.9218749, 1.9218749)
+texture = SubResource("CompressedTexture2D_w6bp1")
+
+[node name="Label" type="Label" parent="PlayerEquipment/PanelContainer/MarginContainer/VBoxContainer/Sprite2D" unique_id=77257850]
+texture_filter = 1
+offset_left = -22.373985
+offset_top = -28.617884
+offset_right = 22.626015
+offset_bottom = -11.617884
+text = "Armour"
+label_settings = SubResource("LabelSettings_qq7qp")
+
+[node name="SwiftGrid" type="Container" parent="PlayerEquipment/PanelContainer/MarginContainer/VBoxContainer" unique_id=652092760]
 custom_minimum_size = Vector2(82, 310)
 layout_mode = 2
 script = ExtResource("1_fqdny")

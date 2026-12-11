@@ -4,14 +4,45 @@
 [ext_resource type="Script" uid="uid://n72h5cs3yd3b" path="res://addons/Swift_Inventory/Classes/SwiftRule.gd" id="2_7op2y"]
 [ext_resource type="Script" uid="uid://ddpogvrv0ol54" path="res://addons/Swift_Inventory/Classes/SwiftInventory.gd" id="3_hk3fh"]
 
-[sub_resource type="Resource" id="Resource_8g1ut"]
+[sub_resource type="Resource" id="Resource_2c04f"]
 script = ExtResource("2_7op2y")
+allowed_category = Array[int]([4])
+metadata/_custom_type_script = "uid://n72h5cs3yd3b"
+
+[sub_resource type="Resource" id="Resource_cou6p"]
+script = ExtResource("2_7op2y")
+allowed_category = Array[int]([5])
+metadata/_custom_type_script = "uid://n72h5cs3yd3b"
+
+[sub_resource type="Resource" id="Resource_bk253"]
+script = ExtResource("2_7op2y")
+allowed_category = Array[int]([6])
+metadata/_custom_type_script = "uid://n72h5cs3yd3b"
+
+[sub_resource type="Resource" id="Resource_ukd22"]
+script = ExtResource("2_7op2y")
+allowed_category = Array[int]([9])
+metadata/_custom_type_script = "uid://n72h5cs3yd3b"
+
+[sub_resource type="Resource" id="Resource_7op2y"]
+script = ExtResource("2_7op2y")
+allowed_category = Array[int]([9])
+metadata/_custom_type_script = "uid://n72h5cs3yd3b"
+
+[sub_resource type="Resource" id="Resource_hk3fh"]
+script = ExtResource("2_7op2y")
+allowed_category = Array[int]([9])
 metadata/_custom_type_script = "uid://n72h5cs3yd3b"
 
 [resource]
 script = ExtResource("3_hk3fh")
 size = 6
 slot_rules = Dictionary[int, ExtResource("2_7op2y")]({
-0: SubResource("Resource_8g1ut")
+0: SubResource("Resource_2c04f"),
+1: SubResource("Resource_ukd22"),
+2: SubResource("Resource_cou6p"),
+3: SubResource("Resource_7op2y"),
+4: SubResource("Resource_bk253"),
+5: SubResource("Resource_hk3fh")
 })
 metadata/_custom_type_script = "uid://ddpogvrv0ol54"

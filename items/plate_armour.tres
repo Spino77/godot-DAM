@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SwiftItemData" format=3 uid="uid://4fnpxqdpqut6"]
+
+[ext_resource type="Texture2D" uid="uid://mj4c21kgk00o" path="res://sprites/Plate armour.png" id="1_hi2l0"]
+[ext_resource type="Script" uid="uid://cq5053m8y7vf1" path="res://addons/Swift_Inventory/Classes/SwiftItemData.gd" id="1_l7scf"]
+
+[resource]
+script = ExtResource("1_l7scf")
+id = &"plate_armour"
+display_name = "Plate armour"
+description = "A plate armour that covers both the chest and arms"
+icon = ExtResource("1_hi2l0")
+category = 5
+metadata/_custom_type_script = "uid://cq5053m8y7vf1"

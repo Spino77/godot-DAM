@@ -1,6 +1,6 @@
 extends VBoxContainer
 
-@onready var player_grid: SwiftGrid = $PanelContainer/MarginContainer/SwiftGrid
+@onready var player_grid: SwiftGrid = $PanelContainer/MarginContainer/VBoxContainer/SwiftGrid
 
 var inventory_open = false
 
