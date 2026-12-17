@@ -40,5 +40,24 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, velocidad)
 	move_and_slide()
 	
+	#Save position for when exiting dungeon
+	#Do this but save on file
+	if Input.is_action_just_pressed("select") and GlobalVars.enter_allow:
+		saveToFile()
+		readFile()
+	
 	if debug_toggle == true:
 		lbl_coords.text = str((global_position / 32).round())
+
+
+
+func saveToFile():
+	#save map
+	var player_save_file_path = "res://" + "player" + ".txt"
+	
+	var write_to_player_file = FileAccess.open(player_save_file_path, FileAccess.WRITE)
+	write_to_player_file.store_line(str(global_position))
+
+func readFile():
+	var player_save_file_path = "res://" + "player" + ".txt"
+	print(FileAccess.get_file_as_string(player_save_file_path))

@@ -7,8 +7,6 @@ func _ready():
 
 func _process(delta: float):
 	if Input.is_action_just_pressed("select") and GlobalVars.enter_allow:
-		GlobalVars.player_pos = Vector2i(self.position.x, self.position.y)
-		#GlobalVars.current_dung_pos = (str(self.position.x) + " | " + str(self.position.y) + " , ")
 		queue_free()
 		get_tree().change_scene_to_file("res://escenas/dungeon.tscn")
 	if position.x == 0:

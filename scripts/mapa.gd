@@ -33,8 +33,14 @@ func _ready():
 	generateplayer()
 
 func generateplayer():
+	#TODO | Needs a way to read the current saved coordenates ex: (10.0, 223.5) as the 2 ints
+	#var player_save_file_path = "res://" + "player" + ".txt"
+	#var fileReader = FileAccess.open(player_save_file_path, FileAccess.READ)
+	#var posString = fileReader.get_line()
+	#var posfinal = Vector2i()
 	var player = player.instantiate()
 	add_child(player)
+	#player.position = posfinal
 	player.position = GlobalVars.player_pos
 
 func generateMap():
