@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SwiftItemData" format=3 uid="uid://dyhbrvcggl3e6"]
+
+[ext_resource type="Script" uid="uid://cq5053m8y7vf1" path="res://addons/Swift_Inventory/Classes/SwiftItemData.gd" id="1_5hw2y"]
+[ext_resource type="Texture2D" uid="uid://bc471n3pme3uj" path="res://sprites/ruby_ring_gold.png" id="1_dljvn"]
+
+[resource]
+script = ExtResource("1_5hw2y")
+id = &"gold_ruby_ring"
+display_name = "Golden ruby ring"
+description = "A ruby ring made of gold"
+icon = ExtResource("1_dljvn")
+category = 9
+metadata/_custom_type_script = "uid://cq5053m8y7vf1"

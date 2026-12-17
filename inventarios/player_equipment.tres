@@ -9,24 +9,24 @@ script = ExtResource("2_7op2y")
 allowed_category = Array[int]([4])
 metadata/_custom_type_script = "uid://n72h5cs3yd3b"
 
-[sub_resource type="Resource" id="Resource_cou6p"]
-script = ExtResource("2_7op2y")
-allowed_category = Array[int]([5])
-metadata/_custom_type_script = "uid://n72h5cs3yd3b"
-
-[sub_resource type="Resource" id="Resource_bk253"]
-script = ExtResource("2_7op2y")
-allowed_category = Array[int]([6])
-metadata/_custom_type_script = "uid://n72h5cs3yd3b"
-
 [sub_resource type="Resource" id="Resource_ukd22"]
 script = ExtResource("2_7op2y")
 allowed_category = Array[int]([9])
 metadata/_custom_type_script = "uid://n72h5cs3yd3b"
 
+[sub_resource type="Resource" id="Resource_cou6p"]
+script = ExtResource("2_7op2y")
+allowed_category = Array[int]([5])
+metadata/_custom_type_script = "uid://n72h5cs3yd3b"
+
 [sub_resource type="Resource" id="Resource_7op2y"]
 script = ExtResource("2_7op2y")
 allowed_category = Array[int]([9])
+metadata/_custom_type_script = "uid://n72h5cs3yd3b"
+
+[sub_resource type="Resource" id="Resource_bk253"]
+script = ExtResource("2_7op2y")
+allowed_category = Array[int]([6])
 metadata/_custom_type_script = "uid://n72h5cs3yd3b"
 
 [sub_resource type="Resource" id="Resource_hk3fh"]
